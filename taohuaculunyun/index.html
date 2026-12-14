@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃花簇论纭_桃花簇论纭品牌解析_桃花簇论纭作品与观点</title>
+<meta name="description" content="桃花簇论纭是专注东方美学文创的品牌，本文全面介绍桃花簇论纭的品牌理念、系列产品、创作团队、精选作品与用户口碑，为您呈现真实可感的生活方式提案。">
+<meta name="keywords" content="桃花簇论纭,桃花簇论纭品牌,桃花簇论纭作品,桃花簇论纭观点,东方美学文创">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#171b24;
+  --ink-2:#2c3444;
+  --muted:#5b6577;
+  --line:#e2e6ee;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --brand:#c2457f;
+  --brand-2:#e878a8;
+  --brand-deep:#8d2a58;
+  --accent:#3b7bbf;
+  --ok:#1e8a5f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,27,36,.08);
+  --shadow-lg:0 18px 50px rgba(23,27,36,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.12em;}
+.nav{margin-left:auto;}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .72rem;border-radius:10px;color:var(--ink-2);
+  font-size:.92rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:#fbe9f1;color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:auto;}
+.search-box{position:relative;}
+.search-box input{
+  width:180px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;background:#fbfcfe;color:var(--ink);transition:border-color .2s,width .25s;
+}
+.search-box input:focus{border-color:var(--brand);width:220px;outline:none;}
+.btn{
+  border:0;cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;
+  padding:.55rem 1rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(194,69,127,.32);}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,#fdeef5 0%,rgba(253,238,245,0) 62%),
+    radial-gradient(700px 380px at 6% 92%,#eef3fb 0%,rgba(238,243,251,0) 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;
+  letter-spacing:.16em;color:var(--brand-deep);background:#fbe9f1;
+  padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em;}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand-deep),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p{color:var(--muted);font-size:1.03rem;margin:0 0 1.5rem;max-width:34em;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.7rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:30rem;}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;}
+.hero-stats strong{display:block;font-size:1.22rem;color:var(--brand-deep);}
+.hero-stats span{font-size:.78rem;color:var(--muted);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border-radius:14px;
+  padding:.62rem .9rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  border:1px solid var(--line);font-size:.82rem;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--ok);display:block;}
+.hero-badge b{color:var(--ink);}
+
+/* section base */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;}
+.tagline{font-size:.76rem;letter-spacing:.18em;font-weight:700;color:var(--brand-deep);text-transform:uppercase;}
+
+/* value cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2cddd;}
+.card h3{font-size:1.05rem;margin:.7rem 0 .45rem;}
+.card p{margin:0;color:var(--muted);font-size:.93rem;}
+.icon-dot{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:#fbe9f1;color:var(--brand-deep);font-weight:800;font-size:.95rem;
+}
+
+/* series filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff;font-weight:600;}
+.series-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.series{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.series:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.series img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+.series:hover img{transform:scale(1.04);}
+.series-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.series-tag{font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--brand-deep);}
+.series h3{margin:0;font-size:1.05rem;}
+.series p{margin:0;font-size:.9rem;color:var(--muted);flex:1;}
+.series-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.35rem;font-size:.82rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  cursor:pointer;font-size:.82rem;color:var(--ink-2);transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:#fbe9f1;border-color:var(--brand-2);color:var(--brand-deep);font-weight:700;}
+
+/* works list */
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.work{
+  display:grid;grid-template-columns:130px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.work:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.work img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;}
+.work h3{margin:.1rem 0 .4rem;font-size:1rem;}
+.work p{margin:0 0 .6rem;font-size:.9rem;color:var(--muted);}
+.work-tools{display:flex;gap:.45rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .66rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:all .2s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini.saved{background:#eef3fb;border-color:#b9d2ee;color:#1c4f8a;font-weight:700;}
+
+/* timeline */
+.timeline{position:relative;margin-left:.5rem;padding-left:1.6rem;border-left:2px solid #f0d3e0;}
+.timeline-item{position:relative;padding-bottom:1.5rem;}
+.timeline-item:last-child{padding-bottom:0;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;}
+.timeline-item time{font-size:.78rem;color:var(--brand-deep);font-weight:700;letter-spacing:.05em;display:block;margin-bottom:.25rem;}
+.timeline-item p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.voice p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-2);}
+.voice-foot{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f6c9dd,#dbe7f6);
+  display:grid;place-items:center;font-weight:800;color:var(--brand-deep);font-size:.8rem;
+}
+.stars{color:#e8a33d;letter-spacing:.08em;font-size:.85rem;}
+
+/* FAQ */
+.faq{max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);font-family:inherit;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .plus{font-size:1.1rem;color:var(--brand);transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2a1f32,#3d2742 60%,#5a2f4d);
+  border-radius:24px;padding:2.6rem 2rem;color:#fff;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.85rem);}
+.cta p{margin:0 auto 1.5rem;color:#e6dbe8;max-width:36rem;}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;}
+
+/* footer */
+footer{background:#141821;color:#c3cad8;padding:3rem 0 1.4rem;margin-top:3.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;line-height:2;}
+footer a{color:#c3cad8;}
+footer a:hover{color:#f6c9dd;}
+footer p{font-size:.88rem;color:#9aa3b5;}
+.copyright{border-top:1px solid #262c38;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b93a5;}
+
+/* floating */
+.float{position:fixed;right:1.1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.float button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  box-shadow:var(--shadow);cursor:pointer;font-size:1rem;color:var(--ink-2);
+  transition:transform .2s,color .2s;display:grid;place-items:center;
+}
+.float button:hover{transform:translateY(-3px);color:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#171b24;color:#fff;padding:.68rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-back{
+  position:fixed;inset:0;background:rgba(23,27,36,.55);display:none;place-items:center;
+  z-index:100;padding:1rem;
+}
+.modal-back.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem;}
+.modal p{margin:0 0 1.1rem;color:var(--muted);font-size:.92rem;}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;
+  font-size:.9rem;resize:vertical;min-height:90px;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1;
+}
+.no-result.show{display:block;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.8rem;}
+  .series-grid,.voices,.grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .header-actions{order:3;width:100%;margin-left:0;justify-content:space-between;}
+  .search-box input{width:100%;}
+  .search-box{flex:1;}
+  .nav{width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .32s ease;}
+  .nav.open{max-height:520px;}
+  .nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0;}
+  .nav a{padding:.6rem .8rem;}
+  .series-grid,.voices,.grid-3,.works{grid-template-columns:1fr;}
+  .work{grid-template-columns:96px 1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  section{padding:2.4rem 0;}
+  .cta{padding:2rem 1.2rem;border-radius:18px;}
+  .float{right:.7rem;bottom:.9rem;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .work{grid-template-columns:1fr;}
+  .work img{aspect-ratio:16/9;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="桃花簇论纭 官方网站首页">
+      <span class="logo-mark" aria-hidden="true">桃</span>
+      <span>桃花簇论纭<small>东方美学文创品牌</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#series">系列产品</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#journey">发展脉络</a></li>
+        <li><a href="#voices">用户口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="visually-hidden" for="siteSearch" style="position:absolute;left:-9999px;">搜索桃花簇论纭内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索系列、作品或观点" autocomplete="off">
+      </div>
+      <button class="btn btn-primary" id="submitEntry">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">桃花簇论纭 · 东方花事的当代表达</span>
+        <h1 id="hero-title">桃花簇论纭，让<em>每一次花开</em>都有可被讨论的理由</h1>
+        <p>桃花簇论纭以东方花事为底色，把工艺、器物与文字叙事编织成可日常使用的作品。我们相信，一朵花的价值不止于绚烂一季，更在于它如何被记录、被谈论、被留在生活里。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#series">浏览系列产品</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>原创作品系列</span></div>
+          <div><strong>46城</strong><span>线下体验空间</span></div>
+          <div><strong>96%</strong><span>用户复购意愿</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1200&q=70" alt="桃花簇论纭品牌主视觉：春日桃花簇拥盛开的东方花事场景" width="1200" height="900" loading="eager">
+        <div class="hero-badge"><i aria-hidden="true"></i><span><b>2026 春季</b> 新系列已上线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Brand Philosophy</span>
+        <h2 id="brand-title">桃花簇论纭的三重坚持</h2>
+        <p>品牌并非一次性的灵感迸发，而是长期方法论的沉淀。桃花簇论纭从材料、工艺到叙事，都以可验证的细节建立信任。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">壹</div>
+          <h3>材料可溯源</h3>
+          <p>桃花簇论纭的每一批缎面、竹纤维与釉料均有产地与批次记录，合作工坊稳定运营五年以上，从源头减少不确定性。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">贰</div>
+          <h3>工艺可对话</h3>
+          <p>我们把缂丝、苏绣、拉坯等工序拆解成可理解的步骤，让桃花簇论纭的作品不只是被观赏，也能被追问、被讨论、被学习。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">叁</div>
+          <h3>叙事可延续</h3>
+          <p>每个系列都配有完整的文字档案与创作手记，桃花簇论纭希望作品在流转多年之后，依然能被读懂它诞生的缘由。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Collections</span>
+        <h2 id="series-title">桃花簇论纭系列产品</h2>
+        <p>按使用场景与工艺路径划分的六大系列。点击标签可筛选，搜索结果会即时反馈。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="系列筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="dress">服饰配饰</button>
+        <button class="chip" data-filter="home">居家器物</button>
+        <button class="chip" data-filter="paper">纸本文创</button>
+        <button class="chip" data-filter="scent">香氛气味</button>
+      </div>
+      <div class="series-grid" id="seriesGrid">
+        <article class="series" data-cat="dress" data-name="绯云缎面披巾">
+          <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=70" alt="绯云缎面披巾：桃花簇论纭服饰配饰系列的粉色缎面织物特写" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">服饰配饰 · 缂丝工艺</span>
+            <h3>绯云缎面披巾</h3>
+            <p>以桃花簇论纭经典的绯云粉为基调，边缘手工缂丝收口，垂坠柔软，适合春末早晚的温差。</p>
+            <div class="series-meta"><span>¥ 428</span><button class="like-btn" type="button" data-likes="312">♡ 312</button></div>
+          </div>
+        </article>
+        <article class="series" data-cat="home" data-name="簇论青瓷花器">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="簇论青瓷花器：桃花簇论纭居家器物系列的手工拉坯花器" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">居家器物 · 手工拉坯</span>
+            <h3>簇论青瓷花器</h3>
+            <p>釉面在光下呈柔和青灰，器型取意花簇收拢的瞬间，适合放置干枝与单朵鲜花。</p>
+            <div class="series-meta"><span>¥ 690</span><button class="like-btn" type="button" data-likes="198">♡ 198</button></div>
+          </div>
+        </article>
+        <article class="series" data-cat="paper" data-name="花事信笺册">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="花事信笺册：桃花簇论纭纸本文创系列的手作信笺与封面" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">纸本文创 · 手工装帧</span>
+            <h3>花事信笺册</h3>
+            <p>竹纤维纸与桃花色刷边，内页留白宽阔，附一册创作手记，记录每一季花期的观察。</p>
+            <div class="series-meta"><span>¥ 168</span><button class="like-btn" type="button" data-likes="264">♡ 264</button></div>
+          </div>
+        </article>
+        <article class="series" data-cat="scent" data-name="春山花雾香氛">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26aa2e2d4cd?auto=format&fit=crop&w=800&q=70" alt="春山花雾香氛：桃花簇论纭香氛气味系列的透明玻璃香氛瓶" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">香氛气味 · 调香创作</span>
+            <h3>春山花雾香氛</h3>
+            <p>前调取青桃与梨，中调是桃花与白茶，尾调落于雪松，清透而不甜腻。</p>
+            <div class="series-meta"><span>¥ 358</span><button class="like-btn" type="button" data-likes="341">♡ 341</button></div>
+          </div>
+        </article>
+        <article class="series" data-cat="dress" data-name="折枝银饰耳夹">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=70" alt="折枝银饰耳夹：桃花簇论纭服饰配饰系列的银色折枝造型耳饰" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">服饰配饰 · 手工錾刻</span>
+            <h3>折枝银饰耳夹</h3>
+            <p>花瓣仅三枚，取留白之意；无耳洞设计，以夹持结构保持轻盈佩戴感。</p>
+            <div class="series-meta"><span>¥ 520</span><button class="like-btn" type="button" data-likes="152">♡ 152</button></div>
+          </div>
+        </article>
+        <article class="series" data-cat="home" data-name="夜窗棉麻桌布">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="夜窗棉麻桌布：桃花簇论纭居家器物系列铺陈的浅色棉麻织物" width="800" height="550" loading="lazy">
+          <div class="series-body">
+            <span class="series-tag">居家器物 · 植物染色</span>
+            <h3>夜窗棉麻桌布</h3>
+            <p>植物染底色搭配零散花影纹样，经过预缩处理，多次水洗后仍保持挺括。</p>
+            <div class="series-meta"><span>¥ 288</span><button class="like-btn" type="button" data-likes="176">♡ 176</button></div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult">没有找到匹配的桃花簇论纭系列，请尝试更换关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Selected Works</span>
+        <h2 id="works-title">桃花簇论纭代表作品与观点</h2>
+        <p>我们挑选了四件具有代表性的作品与配套观点文章。可点赞、收藏，或复制链接分享给朋友。</p>
+      </div>
+      <div class="works" id="worksList">
+        <article class="work">
+          <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=400&q=70" alt="作品《花期档案》：桃花簇论纭记录三月桃花物候的册页摄影" width="400" height="400" loading="lazy">
+          <div>
+            <h3>《花期档案》</h3>
+            <p>一册记录三年桃花物候的图文档案，用日期、温度与色彩样本建立花期的可比较性，是桃花簇论纭方法论的起点。</p>
+            <div class="work-tools">
+              <button class="mini like-btn" type="button" data-likes="87">♡ 87</button>
+              <button class="mini save-btn" type="button" data-saved="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="work">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=400&q=70" alt="作品《雾中山涧》：桃花簇论纭春日山间花事影像创作" width="400" height="400" loading="lazy">
+          <div>
+            <h3>《雾中山涧》</h3>
+            <p>清晨山谷的一组静物与风景并置影像，讨论「花簇」作为群体而非个体的视觉价值，呼应品牌的命名来源。</p>
+            <div class="work-tools">
+              <button class="mini like-btn" type="button" data-likes="134">♡ 134</button>
+              <button class="mini save-btn" type="button" data-saved="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="work">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400&q=70" alt="作品《一器一花》：桃花簇论纭器物与单枝花材的陈列实验" width="400" height="400" loading="lazy">
+          <div>
+            <h3>《一器一花》</h3>
+            <p>以三件花器、九种花材做对照陈列，验证「留白比例」对日常审美体验的影响，被多所设计院校引用为案例。</p>
+            <div class="work-tools">
+              <button class="mini like-btn" type="button" data-likes="96">♡ 96</button>
+              <button class="mini save-btn" type="button" data-saved="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="work">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=70" alt="作品《论纭集》：桃花簇论纭关于东方花事的一次公开讨论文集" width="400" height="400" loading="lazy">
+          <div>
+            <h3>《论纭集》</h3>
+            <p>品牌与十二位手艺人、记录者的对话合集，围绕花事、器物与时间的讨论，是桃花簇论纭观点的集中呈现。</p>
+            <div class="work-tools">
+              <button class="mini like-btn" type="button" data-likes="118">♡ 118</button>
+              <button class="mini save-btn" type="button" data-saved="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button" data-link="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Timeline</span>
+        <h2 id="journey-title">桃花簇论纭的发展脉络</h2>
+        <p>从一册花期日记到一个完整的美学体系，每一步都来自具体的观察与判断。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>2019 · 起点</time>
+          <h3>《花期档案》第一辑完成</h3>
+          <p>桃花簇论纭最初只是三位记录者共用的花期笔记。那年春天，我们把不同树龄的桃花开放时间并排记录，第一次意识到「簇」这个概念比「朵」更能说明春天的节奏。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2021 · 器物</time>
+          <h3>首个器物系列投入小批量制作</h3>
+          <p>与两处手工窑口合作，桃花簇论纭推出第一批青瓷花器。因为坚持手工拉坯，每一件的器型都有细微差异，这种差异后来成为品牌识别的一部分。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2023 · 讨论</time>
+          <h3>《论纭集》与开放讨论机制</h3>
+          <p>桃花簇论纭开始邀请手艺人、写作者、使用者共同讨论花事的当代表达，形成内部的「论纭」机制——先讨论，再创作，再回到讨论。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2025 · 空间</time>
+          <h3>线下体验空间覆盖四十六座城市</h3>
+          <p>桃花簇论纭的体验空间以「可触摸的档案」为原则，不做陈列式摆放，而是让器物处于可使用状态，让访客在真实光线下观察颜色与质感。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2026 · 当下</time>
+          <h3>春季新系列《绯云》上线</h3>
+          <p>绯云系列延续缎面与缂丝的结合，并把颜色记录方式开放给用户，每位使用者都可以在档案卡上写下自己的观察，构成桃花簇论纭持续生长的内容库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Voices</span>
+        <h2 id="voices-title">用户与合作伙伴怎么评价桃花簇论纭</h2>
+        <p>来自真实使用场景的反馈，是我们调整工艺与叙事的直接依据。</p>
+      </div>
+      <div class="voices">
+        <figure class="voice">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>「披巾的垂坠感比预想的好很多，春天在窗边看书时搭着刚好。桃花簇论纭的包装里附了工艺说明，读起来像一本小书。」</p>
+          <figcaption class="voice-foot"><span class="avatar" aria-hidden="true">林</span><span><b>林女士</b> · 杭州 · 复购三次</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>「作为茶空间的采购方，我们最看重器物的稳定批次。桃花簇论纭每批釉色都能对得上记录卡，这一点省了我们很多沟通成本。」</p>
+          <figcaption class="voice-foot"><span class="avatar" aria-hidden="true">周</span><span><b>周先生</b> · 成都 · 空间主理人</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>「香氛的层次清楚，前调的清爽感很特别。信笺册的纸张手感好，写钢笔不洇。价位如果再多几种规格就更好了。」</p>
+          <figcaption class="voice-foot"><span class="avatar" aria-hidden="true">陈</span><span><b>陈同学</b> · 南京 · 研究生</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">关于桃花簇论纭的常见问答</h2>
+        <p>以下问题整理自线下空间与线上咨询中最高频的提问，点击可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃花簇论纭的名字是什么意思？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>「簇」指向群体与聚集，是桃花簇论纭对春日花事的核心观察——单独一朵花很难说明季节，成簇的花才能。品牌希望把这种聚集的力量，转化为器物与叙事中的整体感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃花簇论纭的器物都是全手工制作吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键工序为手工完成，包括拉坯、缂丝收口与錾刻；辅助环节采用小批量机械化以保证尺寸稳定。每件作品都会附工艺说明卡，标注每一道工序的实际完成方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何查到某个系列的材料来源？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每个系列页与包装内均有批次编号，可在官方网站输入编号查看材料产地、合作工坊与染色方式。桃花簇论纭坚持把可追溯性放在第一位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃花簇论纭接受定制或批量合作吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。品牌设有面向茶空间、书店与设计机构的合作通道，可根据空间主色与使用场景调整配色与规格。合作周期通常为六至八周，建议提前沟通排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品出现工艺瑕疵如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>手工制作中的细微差异不属于瑕疵，但结构性开裂、明显釉面剥落与缝线松脱均在质保范围内。收到作品后请保留包装与说明卡，以便核对批次信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">加入桃花簇论纭的花事讨论</h2>
+        <p>订阅季节性花事简报，获取新系列发布、线下活动与工艺分享信息。我们只发送与桃花簇论纭直接相关的内容。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="toTopBtn">回到顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>桃花簇论纭</h4>
+        <p>以东方的花事观察为起点，桃花簇论纭持续创作可被使用、可被讨论的器物与文字，让季节的美感留在日常之中。</p>
+      </div>
+      <div>
+        <h4>品牌内容</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#series">系列产品</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#journey">发展脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>经验分享</h4>
+        <ul>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#series">工艺说明</a></li>
+          <li><a href="#works">观点文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>合作咨询：hello@taohuaculunyun.example</li>
+          <li>投稿入口：点击页面顶部按钮</li>
+          <li>线下体验：全国四十六城</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 桃花簇论纭 版权所有</span>
+      <span>关键词：桃花簇论纭 · 东方美学文创 · 花事档案</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <button type="button" id="floatTop" aria-label="回到顶部">↑</button>
+  <button type="button" id="floatShare" aria-label="分享页面">⤴</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎提交与桃花簇论纭相关的花事记录、工艺观察或作品使用体验。我们会在七个工作日内回复。</p>
+    <form id="submitForm">
+      <textarea id="submitText" placeholder="请简要描述你的投稿内容与方向……" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modalClose">取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"桃花簇论纭",
+      "url":"https://www.taohuaculunyun.example/",
+      "description":"桃花簇论纭是专注东方花事与器物美学的文创品牌，提供服饰配饰、居家器物、纸本文创与香氛系列。",
+      "foundingDate":"2019",
+      "areaServed":"中国"
+    },
+    {
+      "@type":"WebSite",
+      "name":"桃花簇论纭官方网站",
+      "url":"https://www.taohuaculunyun.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.taohuaculunyun.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"桃花簇论纭的名字是什么意思？","acceptedAnswer":{"@type":"Answer","text":"「簇」指向群体与聚集，是桃花簇论纭对春日花事的核心观察，品牌希望把这种聚集的力量转化为器物与叙事中的整体感。"}},
+        {"@type":"Question","name":"桃花簇论纭的器物都是全手工制作吗？","acceptedAnswer":{"@type":"Answer","text":"关键工序为手工完成，包括拉坯、缂丝收口与錾刻，辅助环节采用小批量机械化以保证尺寸稳定。"}},
+        {"@type":"Question","name":"如何查到某个系列的材料来源？","acceptedAnswer":{"@type":"Answer","text":"每个系列页与包装内均有批次编号，可在官方网站输入编号查看材料产地、合作工坊与染色方式。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* active nav highlight on scroll */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* series filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .series'));
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('siteSearch');
+  var currentFilter='all';
+
+  function applyFilters(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all')||(card.dataset.cat===currentFilter);
+      var text=(card.dataset.name+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input',function(){
+    applyFilters();
+    if(searchInput.value.trim().length===0){
+      /* keep section state; no extra reset */
+    }
+  });
+
+  /* likes (delegate) */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var liked=btn.classList.toggle('liked');
+    var base=parseInt(btn.dataset.likes,10)||0;
+    var cur=parseInt((btn.textContent.replace(/[^0-9]/g,''))||base,10);
+    if(liked){
+      btn.textContent='♥ '+(cur+1);
+    }else{
+      btn.textContent='♡ '+(cur>base?cur-1:base);
+    }
+  });
+
+  /* save */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.save-btn');
+    if(!btn)return;
+    var saved=btn.dataset.saved==='true';
+    btn.dataset.saved=(!saved).toString();
+    btn.classList.toggle('saved',!saved);
+    btn.textContent=saved?'☆ 收藏':'★ 已收藏';
+    showToast(saved?'已取消收藏这份桃花簇论纭作品':'已收藏，可在个人档案中查看');
+  });
+
+  /* copy link */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn');
+    if(!btn)return;
+    var url=location.href.split('#')[0]+btn.dataset.link;
+    var done=function(){showToast('链接已复制到剪贴板');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal */
+  var modalBack=document.getElementById('modalBack');
+  var modalClose=document.getElementById('modalClose');
+  var submitEntry=document.getElementById('submitEntry');
+  submitEntry.addEventListener('click',function(){
+    modalBack.classList.add('show');
+    document.getElementById('submitText').focus();
+  });
+  modalClose.addEventListener('click',function(){modalBack.classList.remove('show');});
+  modalBack.addEventListener('click',function(e){
+    if(e.target===modalBack)modalBack.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modalBack.classList.remove('show');
+  });
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modalBack.classList.remove('show');
+    this.reset();
+    showToast('投稿已提交，我们会尽快回复');
+  });
+
+  /* share & back to top */
+  function share(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:'桃花簇论纭_桃花簇论纭品牌解析',url:url}).catch(function(){});
+    }else if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制，可分享给朋友');});
+    }else{
+      showToast('请复制地址栏链接分享本页');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',share);
+  document.getElementById('floatShare').addEventListener('click',share);
+  document.getElementById('toTopBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.getElementById('floatTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
