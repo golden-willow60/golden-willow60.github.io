@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窑姐_窑姐民俗文化体验_窑姐手作与故事</title>
+<meta name="description" content="窑姐民俗文化品牌官网，讲述窑姐的手作技艺、器物故事与人文生活，提供窑姐体验工坊、器物选购与故事专栏，传承质朴手艺与生活美学。">
+<meta name="keywords" content="窑姐,窑姐民俗文化,窑姐手作,窑姐故事,窑器体验">
+<link rel="canonical" href="https://www.yaojie-craft.com/">
+<meta property="og:title" content="窑姐_窑姐民俗文化体验_窑姐手作与故事">
+<meta property="og:description" content="窑姐民俗文化品牌官网，讲述窑姐的手作技艺、器物故事与人文生活。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "窑姐",
+  "alternateName": "窑姐民俗文化",
+  "description": "窑姐是以手作器物与民俗体验为核心的民俗文化品牌，专注窑火技艺、器物故事与生活美学。",
+  "url": "https://www.yaojie-craft.com/",
+  "logo": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=200&q=60",
+  "slogan": "一窑烟火，一世手艺",
+  "foundingDate": "2014",
+  "areaServed": "中国"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#c2683a;
+  --brand-light:#e8f1ef;
+  --ink:#1d2b2a;
+  --ink-2:#42524f;
+  --muted:#6b7b78;
+  --line:#d9e2e0;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --accent:#f0b24a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,95,91,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:.04em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#3f9187);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand);outline:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,border-color .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);width:210px}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .75rem;font-size:1.1rem;cursor:pointer;
+}
+.search-tip{
+  position:absolute;top:110%;left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);font-size:.85rem;color:var(--muted);
+  padding:.5rem .8rem;display:none;z-index:60;
+}
+.search-tip.show{display:block}
+
+/* Hero */
+.hero{padding:3.2rem 0 2.6rem;background:linear-gradient(160deg,var(--brand-light) 0%,var(--bg) 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.25rem .9rem;font-size:.85rem;margin-bottom:1rem;
+  box-shadow:0 4px 12px rgba(31,95,91,.06);
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.3;color:var(--ink);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{margin-top:1rem;color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-actions{margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,91,.25)}
+.btn-primary:hover{background:#174a47;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure .badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.6rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2);
+  border-left:4px solid var(--brand-2);
+}
+.hero-figure .badge strong{display:block;color:var(--brand);font-size:1.05rem}
+.stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.stats div strong{display:block;font-size:1.4rem;color:var(--brand)}
+.stats div span{font-size:.85rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.16em}
+.section-head h2{font-size:clamp(1.45rem,3vw,2rem);margin:.4rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);font-size:.98rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-copy p{color:var(--ink-2);margin-bottom:1rem}
+.about-copy h3{color:var(--brand);margin:1.2rem 0 .5rem;font-size:1.12rem}
+.about-list li{display:flex;gap:.6rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem}
+.about-list li::before{content:"◆";color:var(--brand-2);font-size:.7rem;line-height:2.1}
+.about-figure{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.about-figure img{border-radius:var(--radius);object-fit:cover;box-shadow:var(--shadow)}
+.about-figure img:first-child{grid-row:span 2;height:100%;aspect-ratio:3/4}
+.about-figure img:not(:first-child){aspect-ratio:4/3}
+
+/* 工坊卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(31,95,91,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3cf}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;color:var(--ink);margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.85rem;color:var(--muted)}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand);border-radius:999px;padding:.14rem .65rem;font-size:.78rem;font-weight:600}
+
+/* 故事 */
+.story-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.story-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;box-shadow:0 4px 14px rgba(31,95,91,.05)}
+.story-main h3{font-size:1.25rem;margin-bottom:.6rem}
+.story-main p{color:var(--ink-2);margin-bottom:.8rem;font-size:.95rem}
+.story-tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tool-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tool-btn.active.like{background:var(--brand-2);border-color:var(--brand-2)}
+.story-side{display:flex;flex-direction:column;gap:1rem}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 4px 14px rgba(31,95,91,.05)}
+.side-card h4{font-size:.95rem;color:var(--brand);margin-bottom:.7rem}
+.side-card ul li{display:flex;justify-content:space-between;gap:.6rem;font-size:.88rem;color:var(--ink-2);padding:.4rem 0;border-bottom:1px dashed var(--line)}
+.side-card ul li:last-child{border-bottom:none}
+.side-card ul li span{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.comment-list{margin-top:.6rem}
+.comment{
+  display:flex;gap:.7rem;padding:.6rem 0;border-bottom:1px dashed var(--line);
+}
+.comment:last-child{border-bottom:none}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-weight:700;font-size:.8rem;flex:none}
+.comment b{font-size:.85rem;color:var(--ink)}
+.comment p{font-size:.85rem;color:var(--ink-2);margin:0}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:999;box-shadow:0 10px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 器物/筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.product-body{padding:.85rem 1rem 1rem;flex:1;display:flex;flex-direction:column;gap:.3rem}
+.product-body h3{font-size:.98rem}
+.product-body p{font-size:.83rem;color:var(--muted);flex:1}
+.price{color:var(--brand-2);font-weight:700;font-size:.95rem}
+.product-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem}
+.fav-btn{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;font-size:.78rem;padding:.22rem .7rem;cursor:pointer;transition:all .18s}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn.active{background:var(--accent);border-color:var(--accent);color:#4a3200;font-weight:600}
+
+/* FAQ */
+.faq-list{max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#2b7a71 100%);
+  border-radius:24px;color:#fff;padding:2.8rem 2.2rem;display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(31,95,91,.28);
+}
+.cta h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin-bottom:.6rem}
+.cta p{color:#d9ece8;font-size:.96rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent);color:#4a3200}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* FOOTER */
+footer{background:#132b29;color:#c9dad7;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:#a8bfbb;line-height:1.9}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:.8rem}
+.foot-logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#3f9187,#6fc0b3);display:grid;place-items:center;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8ba5a1}
+.share-link{background:none;border:none;color:#c9dad7;cursor:pointer;font-size:.86rem;text-align:left;padding:0;transition:color .18s}
+.share-link:hover{color:#fff}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,95,91,.35);opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:#174a47;transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.story-wrap,.cta{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .products{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero h1{margin-top:.4rem}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:0 18px 30px rgba(31,95,91,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{display:block;padding:.6rem .8rem}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .hero{padding:2.2rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .stats{gap:1.2rem}
+  .stats div strong{font-size:1.2rem}
+  .about-figure{grid-template-columns:1fr 1fr}
+  .about-figure img:first-child{grid-row:auto;aspect-ratio:4/3;height:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.4rem}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .products{grid-template-columns:1fr}
+  .logo{font-size:1.1rem}
+  .search-box{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="窑姐 品牌首页">
+      <span class="mark" aria-hidden="true">窑</span>
+      窑姐
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于窑姐</a></li>
+        <li><a href="#workshop">体验工坊</a></li>
+        <li><a href="#story">器物故事</a></li>
+        <li><a href="#shop">窑选器物</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="siteSearch" type="search" placeholder="搜索器物与故事" aria-label="站内搜索" autocomplete="off">
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">窑火民俗 · 手作生活</span>
+        <h1 id="heroTitle">窑姐：一窑烟火里，<em>守着手艺与故事</em></h1>
+        <p class="lead">窑姐从乡野窑口走来，把拉坯、修坯、上釉与烧成的老手艺带进日常。我们做的不只是一件器物，更是一段可以被捧在手心的民俗记忆，让每一位来访者都能在窑姐的讲述里，读懂器物背后的温度与时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#workshop">预约窑姐体验工坊</a>
+          <a class="btn btn-ghost" href="#story">先读一段器物故事</a>
+        </div>
+        <div class="stats">
+          <div><strong>12 年</strong><span>窑姐手作深耕</span></div>
+          <div><strong>86 款</strong><span>在售窑选器物</span></div>
+          <div><strong>3.2 万</strong><span>累计到访体验者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=1000&q=70" alt="窑姐手作工坊里摆放整齐的陶坯与拉坯工具" width="1000" height="750" loading="eager">
+        <figcaption class="badge"><strong>窑姐手作工坊</strong>每周三、周六开放体验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">ABOUT YAOJIE</span>
+        <h2 id="aboutTitle">窑姐是谁：从窑口走出来的民俗手艺人</h2>
+        <p>“窑姐”不是某个人的名字，而是乡里人对常年在窑口照料窑火的女性手艺人的称呼。她们懂得看火色、听窑声、辨坯性，也懂得把日子过得踏实。窑姐品牌由此得名，把这份质朴的手艺与生活态度延续到今天。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h3>一门慢手艺，一群守艺人</h3>
+          <p>窑姐的工坊位于群山环抱的老窑区，沿用的是修旧如旧的老窑结构。我们坚持一坯一修、一窑一记，每件器物都留下手作特有的微小差异，也留下窑姐对火候的耐心判断。</p>
+          <p>十多年来，窑姐把散落民间的制坯口诀、纹样图谱与节令习俗逐一整理，让原本只在乡间口耳相传的经验，变成可以被观看、被触摸、被学习的内容。</p>
+          <h3>窑姐坚持的三件事</h3>
+          <ul class="about-list">
+            <li>用本地泥料与自然草木灰釉，减少不必要的工业添加。</li>
+            <li>保留手工痕迹，不追求整齐划一的完美，接受器物的“呼吸感”。</li>
+            <li>把体验与讲述放在同等位置，让来访者理解手艺，而不只是带走器物。</li>
+          </ul>
+        </div>
+        <div class="about-figure">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="窑姐在工坊中仔细修整陶坯边缘" width="800" height="1066" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="窑姐手作工坊里正在晾晒的素坯器物" width="700" height="525" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=70" alt="窑姐工坊中陈列的草木灰釉茶器" width="700" height="525" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工坊 -->
+  <section id="workshop" aria-labelledby="workshopTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">EXPERIENCE</span>
+        <h2 id="workshopTitle">窑姐体验工坊：把手放进泥里，把心放下</h2>
+        <p>不论你是否有基础，窑姐都准备了对应难度的体验内容。每场体验由窑姐亲自带教，从揉泥、定中心到拉出第一只小杯，过程不赶时间，也不设标准答案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="窑姐手作入门体验中拉坯成型的陶杯" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>新手·拉坯入门两小时</h3>
+            <p>从认识泥性开始，窑姐手把手带你定中心、开孔、拉高，完成一只属于自己的小杯，烧成后寄送到家。适合第一次接触手作的朋友。</p>
+            <div class="card-meta"><span class="tag">零基础可约</span><span>¥198 / 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=70" alt="窑姐工坊里为器物上釉的手作过程" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>进阶·草木灰釉上釉课</h3>
+            <p>学习窑姐整理了多年的草木灰釉配方与施釉手法，理解釉层厚薄与烧成效果的关系，亲手完成两件带釉器物，感受火色变化。</p>
+            <div class="card-meta"><span class="tag">需完成入门课</span><span>¥368 / 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="窑姐带领亲子家庭一起体验陶艺手作" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>亲子·窑姐讲故事捏塑</h3>
+            <p>先听窑姐讲一段老窑口的故事，再用泥巴捏出故事里的角色。全程使用安全泥料，适合 5 岁以上孩子与家长共同完成。</p>
+            <div class="card-meta"><span class="tag">亲子共做</span><span>¥258 / 组</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">STORIES</span>
+        <h2 id="storyTitle">器物故事：窑姐讲给你听的十二段窑火记忆</h2>
+        <p>每一件从窑里出来的器物都有来处。窑姐把这些年遇到的器物、人物与节气整理成故事，读完之后再去看器物，你会看见不一样的光泽。</p>
+      </div>
+      <div class="story-wrap">
+        <article class="story-main">
+          <span class="tag">窑姐故事 · 第 07 篇</span>
+          <h3>一只被窑火“留白”的茶盏</h3>
+          <p>那年秋末开窑，窑姐在第二排的角落里发现一只茶盏，盏壁的草木灰釉在高温下流动，留下了一道没有完全化开的浅白痕迹。按老规矩，这类器物通常被视为“次品”。</p>
+          <p>但窑姐把它留下了。她说，那道留白像是山路上的一小片雾，正好落在茶汤要经过的地方。后来这只盏被一位常来工坊的客人带走，客人回信说，每次倒茶都会先看一眼那道痕迹，心就静了半分。</p>
+          <p>窑姐常拿这个故事回应新手：“手作的价值，有时候不在整齐，而在它替你记住了一个不可复制的瞬间。”</p>
+          <div class="story-tools">
+            <button class="tool-btn like" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">326</span></button>
+            <button class="tool-btn" id="favStoryBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="tool-btn" id="copyLinkBtn">🔗 复制链接</button>
+            <button class="tool-btn" id="commentToggle" aria-expanded="false">💬 展开评论</button>
+          </div>
+          <div class="comment-list" id="commentList" hidden>
+            <div class="comment"><span class="avatar">林</span><div><b>林间有风</b><p>看完再去看手里那只盏，真的像多了一层故事。窑姐的文字很稳。</p></div></div>
+            <div class="comment"><span class="avatar">阿</span><div><b>阿陶</b><p>上次去工坊就见过类似的留白，原来是这么回事，长知识了。</p></div></div>
+            <div class="comment"><span class="avatar">周</span><div><b>周末散步</b><p>喜欢“替你记住一个不可复制的瞬间”这句，已经预约了下周的课。</p></div></div>
+          </div>
+        </article>
+        <aside class="story-side">
+          <div class="side-card">
+            <h4>窑姐故事 · 热门阅读</h4>
+            <ul>
+              <li><a href="#story">开窑那天，窑姐说的第一句话</a><span>2.1k</span></li>
+              <li><a href="#story">为什么老窑口的泥要“醒”三天</a><span>1.8k</span></li>
+              <li><a href="#story">新手的第一个杯子通常长什么样</a><span>1.6k</span></li>
+              <li><a href="#story">窑姐的草木灰釉采集笔记</a><span>1.3k</span></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h4>窑姐手作小贴士</h4>
+            <ul>
+              <li><span>拉坯前</span>手掌要充分湿润</li>
+              <li><span>修坯时</span>坯体半干最易下刀</li>
+              <li><span>施釉后</span>静置一夜再入窑</li>
+              <li><span>开窑后</span>器物需缓慢降温</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 器物 -->
+  <section id="shop" aria-labelledby="shopTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">SELECTED WARE</span>
+        <h2 id="shopTitle">窑选器物：从窑姐工坊直达你的茶桌</h2>
+        <p>所有器物均由窑姐工坊手工制作、逐件筛选。你可以按照用途挑选，也可以点开收藏，把喜欢的那件先留下来。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="器物分类筛选">
+        <button class="active" data-filter="all">全部器物</button>
+        <button data-filter="tea">茶器</button>
+        <button data-filter="table">餐器</button>
+        <button data-filter="vase">花器</button>
+      </div>
+      <div class="products" id="productGrid">
+        <article class="product" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=70" alt="窑姐手作草木灰釉圆口茶盏" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·草木灰釉茶盏</h3>
+            <p>圆口浅腹，釉面温润，适合日常泡茶。</p>
+            <span class="price">¥169</span>
+            <div class="product-foot"><span class="tag">茶器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=70" alt="窑姐手作的粗陶提梁茶壶" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·粗陶提梁壶</h3>
+            <p>壶身厚实保温，提梁手感趁手。</p>
+            <span class="price">¥328</span>
+            <div class="product-foot"><span class="tag">茶器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="table">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=600&q=70" alt="窑姐手作质朴陶土餐盘" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·日常陶土餐盘</h3>
+            <p>微微上翘的盘沿，盛菜不易外溢。</p>
+            <span class="price">¥139</span>
+            <div class="product-foot"><span class="tag">餐器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="vase">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=600&q=70" alt="窑姐手作小口素坯花器" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·小口素坯花器</h3>
+            <p>器形收敛，一枝花即有山野气。</p>
+            <span class="price">¥219</span>
+            <div class="product-foot"><span class="tag">花器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="table">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=70" alt="窑姐手作陶土米饭碗" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·手作米饭碗</h3>
+            <p>碗口微敞，端握贴合手掌。</p>
+            <span class="price">¥99</span>
+            <div class="product-foot"><span class="tag">餐器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=600&q=70" alt="窑姐手作公道杯与茶滤组合" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·公道杯与茶滤</h3>
+            <p>出汤顺畅，滤孔细密不挂渣。</p>
+            <span class="price">¥188</span>
+            <div class="product-foot"><span class="tag">茶器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="vase">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=70" alt="窑姐手作双耳陶瓶插花器" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·双耳陶瓶</h3>
+            <p>对称双耳，适合插枝与干花。</p>
+            <span class="price">¥268</span>
+            <div class="product-foot"><span class="tag">花器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="product" data-cat="table">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=600&q=70" alt="窑姐手作陶土汤碗套装" width="600" height="600" loading="lazy">
+          <div class="product-body">
+            <h3>窑姐·陶土汤碗两只装</h3>
+            <p>厚壁保温，适合汤羹与甜品。</p>
+            <span class="price">¥178</span>
+            <div class="product-foot"><span class="tag">餐器</span><button class="fav-btn" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">FAQ</span>
+        <h2 id="faqTitle">关于窑姐体验与器物的常见问答</h2>
+        <p>第一次来窑姐工坊的朋友问得最多的几个问题，我们整理在这里，若还有疑问，欢迎在页末联系我们。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有手作经验，能参加窑姐的拉坯课吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以。窑姐的新手课专为零基础设计，从揉泥和感受泥性开始，老师会全程在旁辅助定中心。大多数人在两小时内都能完成一只小杯或小碗，成品烧成后约 3 至 4 周寄送到家。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">窑姐手作器物可以日常使用和清洗吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以。窑姐售卖的茶器与餐器均经过高温烧成，正常冲泡与盛放食物没有问题。建议使用软布与中性清洁剂手洗，避免骤冷骤热与长时间浸泡，以延长器物寿命。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">体验课做好的作品多久能拿到？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>作品需要阴干、修坯、素烧、施釉后再进行釉烧，整个过程约需 3 至 4 周。完成后窑姐会短信通知，可选择到店自取或快递寄送，寄送费用按实际收取。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团体或亲子活动，窑姐能上门带课吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>支持。窑姐为学校、社区与企业提供团体体验方案，10 人以上可预约上门教学，泥料与工具由工坊统一准备。亲子场次会额外增加故事讲述环节，建议提前两周联系排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购买的器物如果运输破损怎么处理？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>窑姐器物采用双层缓冲包装。如遇运输破损，请在签收后 48 小时内拍照联系客服，核实后可安排补发或退款。手作器物存在细微手作痕迹，不属于质量问题的范畴。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">来窑姐工坊，亲手做一件带着体温的器物</h2>
+          <p>工坊每周三、周六开放体验，团体与亲子场次可单独预约。也可以先关注窑姐的故事专栏，等一个合适的周末再来。</p>
+          <p style="margin-top:.8rem;font-size:.85rem;color:#bfe0da">开放时间：周三 / 周六 10:00–17:30　地址：老窑区手作工坊街 18 号</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#workshop">立即预约体验</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">窑</span>窑姐</div>
+        <p>窑姐民俗文化品牌，专注窑火手作技艺、器物故事与体验工坊，让老手艺在日常生活中继续被使用、被讲述。一窑烟火，一世手艺。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于窑姐</a></li>
+          <li><a href="#workshop">体验工坊</a></li>
+          <li><a href="#story">器物故事</a></li>
+          <li><a href="#shop">窑选器物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>窑姐服务</h4>
+        <ul>
+          <li><a href="#workshop">团体手作体验</a></li>
+          <li><a href="#shop">器物定制咨询</a></li>
+          <li><a href="#faq">售前售后问答</a></li>
+          <li><a href="#contact">到访路线咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系窑姐</h4>
+        <ul>
+          <li>工坊电话：400-860-1728</li>
+          <li>合作邮箱：hello@yaojie-craft.com</li>
+          <li>开放时间：周三 / 周六 10:00–17:30</li>
+          <li><button class="share-link" id="footShare">复制页面链接分享</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 窑姐民俗文化 · 保留所有权利</span>
+      <span>关键词：窑姐 · 窑姐民俗文化 · 窑姐手作 · 器物故事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 搜索前端过滤提示 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var sections = [
+    {name:'关于窑姐', id:'about'},
+    {name:'体验工坊', id:'workshop'},
+    {name:'器物故事', id:'story'},
+    {name:'窑选器物', id:'shop'},
+    {name:'常见问答', id:'faq'},
+    {name:'联系我们', id:'contact'},
+    {name:'草木灰釉茶盏', id:'shop'},
+    {name:'粗陶提梁壶', id:'shop'},
+    {name:'亲子捏塑', id:'workshop'},
+    {name:'拉坯入门', id:'workshop'}
+  ];
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim();
+    if(!q){ searchTip.classList.remove('show'); searchTip.innerHTML=''; return; }
+    var hits = sections.filter(function(s){ return s.name.indexOf(q) > -1; });
+    if(hits.length){
+      searchTip.innerHTML = '找到 ' + hits.length + ' 条相关内容：' +
+        hits.slice(0,3).map(function(h){
+          return '<a href="#'+h.id+'" style="color:var(--brand);text-decoration:underline;margin-right:.4rem">'+h.name+'</a>';
+        }).join('');
+    } else {
+      searchTip.innerHTML = '暂无匹配“<b>'+q+'</b>”，可试试“工坊”“茶器”“故事”。';
+    }
+    searchTip.classList.add('show');
+  });
+  searchInput.addEventListener('blur', function(){
+    setTimeout(function(){ searchTip.classList.remove('show'); }, 180);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) + (active ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.firstChild.nodeValue = active ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    if(active) showToast('已为窑姐故事点赞');
+  });
+
+  /* 收藏故事 */
+  var favStoryBtn = document.getElementById('favStoryBtn');
+  favStoryBtn.addEventListener('click', function(){
+    var active = favStoryBtn.classList.toggle('active');
+    favStoryBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    favStoryBtn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+    showToast(active ? '已收藏这篇窑姐故事' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  copyLinkBtn.addEventListener('click', copyLink);
+  document.getElementById('footShare').addEventListener('click', copyLink);
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.hasAttribute('hidden');
+    if(open){ commentList.removeAttribute('hidden'); } else { commentList.setAttribute('hidden',''); }
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '💬 收起评论' : '💬 展开评论';
+  });
+
+  /* 器物分类筛选 */
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var products = document.querySelectorAll('.product');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      products.forEach(function(p){
+        var match = (f === 'all') || (p.getAttribute('data-cat') === f);
+        p.style.display = match ? '' : 'none';
+      });
+      showToast('已筛选：' + btn.textContent);
+    });
+  });
+
+  /* 器物收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏，可在工坊提货时出示' : '已取消收藏该器物');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '窑姐：一窑烟火，一世手艺', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      copyLink();
+      showToast('分享链接已就绪，可粘贴给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
